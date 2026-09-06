@@ -3,40 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>WOC Finance Consulting Project</title>
 
     <style>
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
             background: #f5f7fa;
             color: #1f2937;
+            line-height: 1.6;
         }
 
         header {
             background: #111827;
             color: white;
             text-align: center;
-            padding: 70px 20px;
+            padding: 75px 20px;
         }
 
         header h1 {
-            font-size: 42px;
+            font-size: 44px;
             margin-bottom: 10px;
         }
 
         header p {
             font-size: 19px;
-            opacity: 0.9;
+            color: #d1d5db;
         }
 
         nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
             background: white;
             padding: 16px;
             text-align: center;
@@ -44,9 +52,9 @@
         }
 
         nav a {
-            margin: 0 15px;
+            margin: 0 18px;
+            color: #1f2937;
             text-decoration: none;
-            color: #374151;
             font-weight: bold;
         }
 
@@ -55,52 +63,139 @@
         }
 
         .container {
-            max-width: 1000px;
-            margin: 40px auto;
+            max-width: 1050px;
+            margin: 45px auto;
             padding: 0 20px;
         }
 
         .card {
             background: white;
-            padding: 30px;
-            margin-bottom: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            padding: 32px;
+            margin-bottom: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
         }
 
         h2 {
-            margin-bottom: 15px;
-            font-size: 28px;
+            font-size: 29px;
+            margin-bottom: 16px;
         }
 
         .question {
-            font-size: 20px;
+            font-size: 21px;
             font-weight: bold;
+        }
+
+        .highlight {
+            border-left: 5px solid #111827;
+            padding-left: 18px;
+        }
+
+        .objectives {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .objective {
+            padding: 22px;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            background: #fafafa;
+        }
+
+        .objective h3 {
+            margin-bottom: 8px;
         }
 
         .roadmap {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 18px;
+            margin-top: 20px;
         }
 
         .lab {
+            padding: 22px;
             border: 1px solid #e5e7eb;
             border-radius: 10px;
-            padding: 20px;
             background: #fafafa;
+        }
+
+        .lab-number {
+            font-size: 14px;
+            font-weight: bold;
+            color: #6b7280;
+            margin-bottom: 6px;
         }
 
         .lab h3 {
             margin-bottom: 8px;
         }
 
-        footer {
-            text-align: center;
-            padding: 30px;
+        .team {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 18px;
+        }
+
+        .team th,
+        .team td {
+            padding: 14px;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+        }
+
+        .team th {
+            background: #f9fafb;
+        }
+
+        .recommendation {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 11px 18px;
             background: #111827;
             color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .github-link:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            background: #111827;
+            color: white;
+            padding: 32px 20px;
             margin-top: 50px;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            .card {
+                padding: 24px;
+            }
         }
     </style>
 </head>
@@ -117,42 +212,79 @@
         <a href="#objectives">Objectives</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#team">Team</a>
+        <a href="#recommendation">Recommendation</a>
     </nav>
 
     <main class="container">
 
         <section id="overview" class="card">
             <h2>Project Question</h2>
-            <p class="question">
-                How should WOC use data to evaluate capital investments
-                and forecast location-specific ROI?
-            </p>
+
+            <div class="highlight">
+                <p class="question">
+                    How should WOC use data to evaluate capital investments
+                    and forecast location-specific ROI?
+                </p>
+            </div>
         </section>
 
         <section class="card">
             <h2>Project Overview</h2>
+
             <p>
-                Our team is focusing on how WOC can better organize and use
+                Our team plans to focus on how WOC can better organize and use
                 its financial information to make better business decisions.
-                One of the main challenges is turning financial data into
-                information that is easy to understand and useful for planning.
+                One of the main issues is taking financial data and turning it
+                into information that is easy to understand and useful for planning.
             </p>
+
             <br>
+
             <p>
-                Our goal is to develop a solution that helps WOC track financial
-                performance, recognize trends, and better understand where it
-                can manage and allocate its resources.
+                We want to create a solution that helps WOC track financial
+                performance, recognize trends, and see where it can better
+                manage its resources.
             </p>
         </section>
 
         <section id="objectives" class="card">
             <h2>Project Objectives</h2>
-            <ul>
-                <li>Organize important financial information.</li>
-                <li>Analyze financial performance and trends.</li>
-                <li>Visualize financial information through dashboards.</li>
-                <li>Support better budgeting and resource allocation.</li>
-            </ul>
+
+            <div class="objectives">
+
+                <div class="objective">
+                    <h3>Organize Financial Data</h3>
+                    <p>
+                        Create a centralized way for WOC to access and understand
+                        important financial information.
+                    </p>
+                </div>
+
+                <div class="objective">
+                    <h3>Analyze Performance</h3>
+                    <p>
+                        Identify financial trends that can support better
+                        business decisions.
+                    </p>
+                </div>
+
+                <div class="objective">
+                    <h3>Visualize Information</h3>
+                    <p>
+                        Use dashboards and technology to make financial data
+                        easier to understand.
+                    </p>
+                </div>
+
+                <div class="objective">
+                    <h3>Improve Allocation</h3>
+                    <p>
+                        Help WOC make more informed budgeting and
+                        resource-allocation decisions.
+                    </p>
+                </div>
+
+            </div>
         </section>
 
         <section id="roadmap" class="card">
@@ -161,60 +293,117 @@
             <div class="roadmap">
 
                 <div class="lab">
-                    <h3>Lab 1 — Tableau</h3>
-                    <p>Financial analysis, visualization, and business strategy.</p>
+                    <div class="lab-number">LAB 01</div>
+                    <h3>Tableau Dashboard & Business Strategy</h3>
+                    <p>
+                        Create a Tableau dashboard showing important financial
+                        information and trends for WOC.
+                    </p>
                 </div>
 
                 <div class="lab">
-                    <h3>Lab 2 — Database</h3>
-                    <p>Database logic and financial data organization.</p>
+                    <div class="lab-number">LAB 02</div>
+                    <h3>Database Logic & Solution Concept</h3>
+                    <p>
+                        Develop a database structure for organizing WOC's
+                        financial information and connecting different data types.
+                    </p>
                 </div>
 
                 <div class="lab">
-                    <h3>Lab 3 — Wix & Cloud</h3>
-                    <p>Prototype interface and cloud evaluation.</p>
+                    <div class="lab-number">LAB 03</div>
+                    <h3>Wix Prototype & Cloud Evaluation</h3>
+                    <p>
+                        Build a basic interface for accessing financial information
+                        and evaluate cloud options.
+                    </p>
                 </div>
 
                 <div class="lab">
-                    <h3>Lab 4 — Backend</h3>
-                    <p>Financial data collection and prototype development.</p>
+                    <div class="lab-number">LAB 04</div>
+                    <h3>Vibe-Coding Backend Prototype</h3>
+                    <p>
+                        Demonstrate how WOC's financial data could be collected,
+                        organized, and accessed.
+                    </p>
                 </div>
 
                 <div class="lab">
-                    <h3>Lab 5 — Risk</h3>
-                    <p>Cybersecurity and financial data risk analysis.</p>
+                    <div class="lab-number">LAB 05</div>
+                    <h3>Cybersecurity Risk Register</h3>
+                    <p>
+                        Identify cybersecurity risks associated with storing and
+                        managing WOC's financial information.
+                    </p>
                 </div>
 
                 <div class="lab">
-                    <h3>Lab 6 — Implementation</h3>
-                    <p>Implementation planning and responsible AI governance.</p>
+                    <div class="lab-number">LAB 06</div>
+                    <h3>Implementation & AI Governance</h3>
+                    <p>
+                        Create an implementation plan and guidelines for
+                        responsible AI use and financial data protection.
+                    </p>
                 </div>
 
             </div>
         </section>
 
         <section id="team" class="card">
-            <h2>Team</h2>
+            <h2>Our Team</h2>
 
-            <p><strong>Alex Borke</strong> — Project Lead</p>
-            <p><strong>Brandon Glucroft</strong> — TBD</p>
-            <p><strong>Adam Mattson</strong> — Technical & Prototype Lead</p>
+            <table class="team">
+                <tr>
+                    <th>Team Member</th>
+                    <th>Role</th>
+                </tr>
+
+                <tr>
+                    <td>Alex Borke</td>
+                    <td>Project & Presentation Lead</td>
+                </tr>
+
+                <tr>
+                    <td>Brandon Glucroft</td>
+                    <td>Data Analysis & Solution Designer</td>
+                </tr>
+
+                <tr>
+                    <td>Adam Mattson</td>
+                    <td>Technical & Prototype Lead</td>
+                </tr>
+
+                <tr>
+                    <td>Anthony Bays</td>
+                    <td>Risk & Governance Lead</td>
+                </tr>
+            </table>
         </section>
 
-        <section class="card">
+        <section id="recommendation" class="card">
             <h2>Preliminary Recommendation</h2>
-            <p>
+
+            <p class="recommendation">
                 WOC should create a centralized financial dashboard to organize
-                and analyze important financial data in order to improve
-                budgeting, resource allocation, and overall decision-making.
+                and analyze important financial data to improve budgeting,
+                resource allocation, and overall decision-making.
             </p>
+
+            <a
+                class="github-link"
+                href="https://github.com/alexborke/WOC-IS-3060-Finance-Group-Project"
+                target="_blank"
+            >
+                View Project Repository →
+            </a>
         </section>
 
     </main>
 
     <footer>
+        <p><strong>WOC × KPMG Consulting Project</strong></p>
         <p>University of Utah — Information Systems 3060</p>
-        <p>KPMG Consulting Project | Fall 2026</p>
+        <p>Fall 2026</p>
     </footer>
 
 </body>
