@@ -9,26 +9,24 @@
 
 ## 📊 Project Overview
 
-This project examines how WOC can use financial and operational data to make more informed capital investment decisions across its locations.
+Our team is focusing on how WOC can better organize and use its financial information to make better business decisions. One of the main challenges is taking financial data and turning it into information that is easy to understand and useful for planning.
 
-Our team will develop a data-driven approach for comparing investment opportunities, forecasting location-specific returns, and determining how WOC can allocate capital toward projects with the greatest potential financial impact.
+Our goal is to develop a solution that helps WOC track financial performance, recognize trends, and better understand where it can manage and allocate its resources.
 
 ---
 
 ## 🎯 Project Objectives
 
-Our project will focus on four primary objectives:
-
-- **Evaluate Capital Investments** — Develop a consistent framework for comparing potential investments.
-- **Forecast Location-Specific ROI** — Analyze how expected returns may differ across WOC locations.
-- **Visualize Financial Performance** — Use dashboards and data visualization to communicate investment insights.
-- **Support Capital Allocation** — Translate our analysis into actionable recommendations for WOC management.
+- **Organize Financial Data** — Create a centralized way for WOC to access and understand important financial information.
+- **Analyze Financial Performance** — Identify financial trends that can support better business decisions.
+- **Visualize Financial Information** — Use dashboards and other tools to make financial data easier to understand.
+- **Improve Resource Allocation** — Help WOC use financial information to improve budgeting and resource allocation decisions.
 
 ---
 
 ## 💡 Preliminary Recommendation
 
-**WOC should implement a location-specific capital investment model that compares projected ROI, costs, and operating performance in order to prioritize investments expected to generate the greatest financial return.**
+**WOC should create a centralized financial dashboard to organize and analyze important financial data in order to improve budgeting, resource allocation, and overall decision-making.**
 
 This recommendation will be tested and refined as our team completes additional analysis throughout the semester.
 
@@ -38,44 +36,43 @@ This recommendation will be tested and refined as our team completes additional 
 
 | Phase | Deliverable | Focus |
 |:---:|---|---|
-| 01 | Tableau Dashboard | Financial analysis & business strategy |
-| 02 | Database & SQL | Financial data structure |
-| 03 | Wix & Cloud | Investment analysis interface |
-| 04 | Backend Prototype | ROI & forecasting model |
-| 05 | Risk Register | Financial, data & cybersecurity risk |
-| 06 | Implementation Plan | Deployment & AI governance |
+| 01 | Tableau Dashboard | Financial information, trends & business strategy |
+| 02 | Database & Solution Concept | Organizing WOC financial information |
+| 03 | Wix & Cloud | Financial information interface & cloud evaluation |
+| 04 | Backend Prototype | Financial data collection, organization & access |
+| 05 | Risk Register | Financial data & cybersecurity risk |
+| 06 | Implementation Plan | Implementation & responsible AI governance |
 
 ---
 
 ## 📈 Key Areas of Analysis
 
-`Financial Modeling` · `Capital Allocation` · `ROI Analysis` · `Tableau` · `SQL` · `Predictive Analytics` · `Data Visualization`
+`Financial Analysis` · `Resource Allocation` · `Data Visualization` · `Tableau` · `Database Design` · `Financial Information Systems` · `AI Governance`
 
 ---
 
 ## 👥 Team
 
-| Team Member | UID | Role |
+| Team Member | Primary Role |
 |---|---|
-| Alex Borke | UID | TBD |
-| Adam Mattson | TBD |
+| Alex Borke | Project Lead |
 | Brandon Glucroft | TBD |
-| Anthony Bays | TBD |
+| Adam Mattson | Technical & Prototype Lead |
 
 ---
 
 ## 📁 Repository Structure
 
-As the project develops, this repository will contain our work from each phase of the consulting engagement.
+As the project develops, this repository will contain our work from each phase of the consulting project.
 
 ```text
 WOC-IS-3060-Finance-Group-Project/
 │
 ├── README.md
-├── 01-tableau-analysis/
-├── 02-database-sql/
+├── 01-tableau-dashboard/
+├── 02-database-solution/
 ├── 03-wix-cloud/
 ├── 04-backend-prototype/
 ├── 05-risk-register/
 ├── 06-implementation/
-├── data/
+└── final-presentation/
