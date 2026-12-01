@@ -51,15 +51,14 @@ This recommendation will be tested and refined as our team completes additional 
 
 ---
 
-## 👥 Team
+## Team and Responsibilities
 
-| Team Member | Primary Role |
-|---|---|
-| Alex Borke | Project Lead |
-| Brandon Glucroft | TBD |
-| Adam Mattson | Technical & Prototype Lead |
-
----
+| Team Member | Primary Role | Responsibilities |
+|---|---|---|
+| Alex Borke | Project and Presentation Lead | Coordinates the project, keeps the recommendation and final deliverables cohesive, manages deadlines, and leads the executive presentation. |
+| Brandon Glucroft | Data Analysis and Solution Design Lead | Leads Labs 1 through 3, analyzes and interprets financial data, helps ensure data is used correctly, and supports the database and solution design. |
+| Adam Mattson | Technical and Prototype Lead | Leads database design, the Wix prototype, backend development, and GitHub organization. |
+| Anthony Bays | Risk and Governance Lead | Leads the Lab 5 cybersecurity risk register and Lab 6 implementation and AI governance plan. Helps ensure the recommendation is realistic and protects financial data appropriately. |
 
 ## 📁 Repository Structure
 
